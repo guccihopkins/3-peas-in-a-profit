@@ -1,0 +1,406 @@
+<!--
+Project: 3 Peas in a Profit - Static Website
+Files included below. Copy each file into its own file in a folder structure before publishing.
+
+Structure:
+- index.html
+- about.html
+- services.html
+- contact.html
+- assets/style.css
+- assets/script.js
+- assets/logo-placeholder.png (replace with your logo)
+
+Instructions: Open index.html in a browser to preview locally. To publish for free: use GitHub Pages or Netlify (deploy the repository or drag-and-drop the folder).
+
+Replace placeholders (EMAIL_HERE, PHONE_HERE, ADDRESS_HERE) with your real contact info.
+-->
+
+===== index.html =====
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3 Peas in a Profit — Home</title>
+  <meta name="description" content="3 Peas in a Profit — Landscaping, welding, building & outdoor home repair services across Colorado.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="index.html"><img src="assets/logo-placeholder.png" alt="3 Peas in a Profit logo" class="logo"> <span>3 Peas in a Profit</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="cta" href="contact.html">Get a Quote</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>3 minds, one mission: profit.</h1>
+          <p class="lead">Handy, honest, and hardworking — landscaping, welding, building, and outdoor home repairs across Colorado (Pueblo, Colorado Springs, Denver, La Junta and beyond).</p>
+          <div class="hero-ctas">
+            <a class="btn" href="services.html">Our Services</a>
+            <a class="btn ghost" href="contact.html">Request a Quote</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="card">
+            <h3>Fast Estimates</h3>
+            <p>Send photos, get a price — we handle everything else.</p>
+            <p class="muted">Call: <strong>PHONE_HERE</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-overview">
+      <div class="container">
+        <h2>Services we offer</h2>
+        <p class="muted">Landscaping • Welding • Building • Outdoor Repairs • Property Maintenance</p>
+        <div class="services-grid">
+          <article class="service-card">
+            <h3>Landscaping & Lawn Care</h3>
+            <p>Design, installation, cleanup, hardscaping, and seasonal maintenance to keep your property looking sharp.</p>
+          </article>
+          <article class="service-card">
+            <h3>Structural & Welding</h3>
+            <p>Steel work, gates, railings, structural repairs, and custom metal fabrication.</p>
+          </article>
+          <article class="service-card">
+            <h3>Building & Decks</h3>
+            <p>Small builds, deck repairs & installs, fences, sheds, and outdoor structures.</p>
+          </article>
+          <article class="service-card">
+            <h3>Outdoor Home Repairs</h3>
+            <p>Gutter repair, siding, exterior trim, concrete patching, and weatherproofing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="coverage">
+      <div class="container">
+        <h2>Serving Colorado</h2>
+        <p class="muted">Pueblo • Colorado Springs • Denver • La Junta — and nearby towns statewide.</p>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="container">
+        <h2>What clients say</h2>
+        <div class="test-grid">
+          <blockquote>"Quick, professional, and the price was fair. Would hire again."<cite>— Alex, Colorado Springs</cite></blockquote>
+          <blockquote>"They welded a custom gate for our yard and did an amazing job."<cite>— Jamie, Pueblo</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-cta">
+      <div class="container contact-cta-row">
+        <div>
+          <h2>Ready to get started?</h2>
+          <p>Send us a message or call for an estimate.</p>
+        </div>
+        <div>
+          <a class="btn" href="contact.html">Request a Quote</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>3 Peas in a Profit</h3>
+        <p class="muted">3 minds, one mission: profit.</p>
+      </div>
+      <div>
+        <p><strong>Locations:</strong> Pueblo, Colorado Springs, Denver, La Junta, Colorado</p>
+        <p><strong>Phone:</strong> PHONE_HERE</p>
+        <p><strong>Email:</strong> EMAIL_HERE</p>
+      </div>
+      <div>
+        <p>&copy; <span id="year"></span> 3 Peas in a Profit</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+
+===== about.html =====
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — 3 Peas in a Profit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="index.html"><img src="assets/logo-placeholder.png" alt="logo" class="logo"> <span>3 Peas in a Profit</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="cta" href="contact.html">Get a Quote</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="about-hero">
+      <h1>About Us</h1>
+      <p class="lead">Three experienced tradespeople working together to deliver excellent service, fair pricing, and durable workmanship.</p>
+    </section>
+
+    <section class="our-story">
+      <h2>Our story</h2>
+      <p>3 Peas in a Profit started as a small crew with a big idea: combine diverse trade skills — landscaping, welding, and building — to offer homeowners and businesses a one-stop solution for outdoor projects and repairs. We believe in clear communication, transparent pricing, and getting the job done right.</p>
+
+      <h3>Our values</h3>
+      <ul>
+        <li>Honesty & transparency</li>
+        <li>Quality craftsmanship</li>
+        <li>Timely communication</li>
+        <li>Safety-first approach</li>
+      </ul>
+    </section>
+
+    <section class="team">
+      <h2>Meet the team</h2>
+      <div class="team-grid">
+        <div class="team-card"><h4>Member 1</h4><p>Landscaping & site prep</p></div>
+        <div class="team-card"><h4>Member 2</h4><p>Welding & metalwork</p></div>
+        <div class="team-card"><h4>Member 3</h4><p>Construction & repairs</p></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>3 Peas in a Profit</h3>
+        <p class="muted">3 minds, one mission: profit.</p>
+      </div>
+      <div>
+        <p><strong>Locations:</strong> Pueblo, Colorado Springs, Denver, La Junta, Colorado</p>
+        <p><strong>Phone:</strong> PHONE_HERE</p>
+        <p><strong>Email:</strong> EMAIL_HERE</p>
+      </div>
+      <div>
+        <p>&copy; <span id="year2"></span> 3 Peas in a Profit</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+
+===== services.html =====
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services — 3 Peas in a Profit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="index.html"><img src="assets/logo-placeholder.png" alt="logo" class="logo"> <span>3 Peas in a Profit</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="cta" href="contact.html">Get a Quote</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h1>Our Services</h1>
+      <p class="lead">We cover a wide range of outdoor and property services. Below are some of our specialized offerings.</p>
+
+      <div class="service-list">
+        <div class="service-item">
+          <h3>Landscaping & Design</h3>
+          <p>Planting, sod, irrigation prep, hardscaping, and cleanup.</p>
+        </div>
+        <div class="service-item">
+          <h3>Welding & Fabrication</h3>
+          <p>Custom gates, railings, structural welding, trailer repair.</p>
+        </div>
+        <div class="service-item">
+          <h3>Decks, Sheds & Small Builds</h3>
+          <p>Builds, repairs, stairs, and deck sealing.</p>
+        </div>
+        <div class="service-item">
+          <h3>Exterior Repairs</h3>
+          <p>Siding, trim, gutters, concrete patching, and weatherproofing.</p>
+        </div>
+        <div class="service-item">
+          <h3>Property Maintenance</h3>
+          <p>Seasonal cleanups, snow removal coordination, and regular maintenance plans.</p>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>3 Peas in a Profit</h3>
+        <p class="muted">3 minds, one mission: profit.</p>
+      </div>
+      <div>
+        <p><strong>Locations:</strong> Pueblo, Colorado Springs, Denver, La Junta, Colorado</p>
+        <p><strong>Phone:</strong> PHONE_HERE</p>
+        <p><strong>Email:</strong> EMAIL_HERE</p>
+      </div>
+      <div>
+        <p>&copy; <span id="year3"></span> 3 Peas in a Profit</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+
+===== contact.html =====
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — 3 Peas in a Profit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="index.html"><img src="assets/logo-placeholder.png" alt="logo" class="logo"> <span>3 Peas in a Profit</span></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="cta" href="contact.html">Get a Quote</a>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h1>Contact Us</h1>
+    <p class="lead">Fill out the form or contact us directly.</p>
+
+    <div class="contact-grid">
+      <form class="contact-form" action="https://formspree.io/f/your_form_id" method="POST">
+        <label>Name<input type="text" name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>Phone<input type="tel" name="phone"></label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <input class="btn" type="submit" value="Send Message">
+      </form>
+
+      <aside class="contact-details">
+        <h3>Call or Email</h3>
+        <p><strong>Phone:</strong> PHONE_HERE</p>
+        <p><strong>Email:</strong> EMAIL_HERE</p>
+        <p><strong>Service Area:</strong> Pueblo, Colorado Springs, Denver, La Junta, Colorado</p>
+        <h4>Quick tip</h4>
+        <p>Attach photos when requesting estimates — it speeds up quoting.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>3 Peas in a Profit</h3>
+        <p class="muted">3 minds, one mission: profit.</p>
+      </div>
+      <div>
+        <p><strong>Locations:</strong> Pueblo, Colorado Springs, Denver, La Junta, Colorado</p>
+        <p><strong>Phone:</strong> PHONE_HERE</p>
+        <p><strong>Email:</strong> EMAIL_HERE</p>
+      </div>
+      <div>
+        <p>&copy; <span id="year4"></span> 3 Peas in a Profit</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+
+===== assets/style.css =====
+/* Simple modern CSS for the small business site */
+:root{--max-width:1100px;--accent:#0f766e;--muted:#6b7280;--bg:#f7f7f9}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;line-height:1.5;margin:0;color:#111;background:var(--bg)}
+.container{max-width:var(--max-width);margin:0 auto;padding:1.5rem}
+.site-header{background:#fff;box-shadow:0 1px 4px rgba(0,0,0,0.06);position:sticky;top:0;z-index:20}
+.nav-row{display:flex;align-items:center;gap:1rem;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;color:inherit}
+.logo{width:44px;height:44px;object-fit:cover;border-radius:6px}
+.main-nav a{margin:0 .6rem;text-decoration:none;color:inherit;font-weight:600}
+.cta{background:var(--accent);color:#fff;padding:.5rem .8rem;border-radius:8px;text-decoration:none;font-weight:600}
+.cta:hover{opacity:.95}
+.hero{padding:3rem 0;background:linear-gradient(180deg,#f8fafb,transparent)}
+.hero-grid{display:grid;grid-template-columns:1fr 360px;gap:2rem;align-items:center}
+.lead{color:var(--muted);font-size:1.05rem}
+.btn{display:inline-block;padding:.6rem 1rem;border-radius:8px;text-decoration:none;background:var(--accent);color:#fff;font-weight:600}
+.btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+.card{background:#fff;padding:1rem;border-radius:10px;box-shadow:0 6px 20px rgba(15,118,110,0.06)}
+.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1rem}
+.service-card{background:#fff;padding:1rem;border-radius:8px}
+.muted{color:var(--muted)}
+.test-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.contact-cta{padding:2rem 0}
+.footer-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;padding:2rem 0;background:#fff;margin-top:2rem}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.team-card{background:#fff;padding:1rem;border-radius:8px}
+.service-list{display:grid;gap:1rem}
+.contact-grid{display:grid;grid-template-columns:1fr 320px;gap:2rem}
+.contact-form label{display:block;margin-bottom:.6rem}
+.contact-form input[type=text],.contact-form input[type=email],.contact-form input[type=tel],.contact-form textarea{width:100%;padding:.6rem;border-radius:6px;border:1px solid #e6e6e9}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .services-grid{grid-template-columns:1fr}
+  .test-grid{grid-template-columns:1fr}
+  .team-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .main-nav{display:none}
+}
+
+===== assets/script.js =====
+// Small script for dynamic year and simple behaviors
+document.addEventListener('DOMContentLoaded',function(){
+  const y = new Date().getFullYear();
+  ['year','year2','year3','year4'].forEach(id=>{const el=document.getElementById(id); if(el) el.textContent = y});
+});
